@@ -1,2 +1,3 @@
-# Flutter-Projects
-Pasting all the random flutter projects i made
+# padhai
+
+A new Flutter project.
